@@ -1,11 +1,8 @@
-### NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
 Efetuar cadastro de turmas
 
 ### ATORES
-1. Secretária
+1. Secretaria
 
 
 ### PRÉ-CONDIÇÕES
@@ -29,7 +26,7 @@ Alternativa ao passo 3 - {Passo 3}**
 3.{Passo 3}
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
+**Turma**
 1.{campo 1}
 2.{campo 2}
 3.{campo 3}
