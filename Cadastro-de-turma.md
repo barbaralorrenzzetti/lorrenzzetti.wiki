@@ -2,15 +2,15 @@
 {Nome do caso de uso}
 
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Efetuar cadastro de turmas
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretária
+
 
 ### PRÉ-CONDIÇÕES
-1.{Pré-condição 1}
-2.{Pré-condição 2}
+1.Ter executado CDU [Cadastro de disciplina](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-disciplina)
+2.Ter executado CDU [Cadastro de curso](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-curso)
 
 ### FLUXO PRINCIPAL
 1.{Passo 1}
