@@ -5,6 +5,8 @@
 * [Cadastro de disciplina](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-disciplina)
 * [Cadastro de professor](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-professor)
 * [Cadastro de aluno](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-aluno)
+* [Cadastro de responsáveis ](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-respons%C3%A1veis)
+
 
 
 
