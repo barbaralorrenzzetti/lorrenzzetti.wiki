@@ -12,9 +12,13 @@ Efetuar cadastro de turmas
 
 ### FLUXO PRINCIPAL
 1.Usuário acessa o link "Cadastro de turmas"
+
 2.Sistema mostra consulta de turmas já cadastradas 
+
 3.Usuário clica no botão "Cadastrar"
+
 4. Sistema abre a tela de cadastro
+
 5.
 
 ### FLUXOS ALTERNATIVOS
@@ -30,6 +34,7 @@ Alternativa ao passo 3 - {Passo 3}**
 
 ### ESTRUTURA DE DADOS
 **Turma**
+
 1.NOME
 
 2.ANO
