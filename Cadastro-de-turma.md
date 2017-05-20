@@ -7,11 +7,12 @@ Efetuar cadastro de turmas
 
 ### PRÉ-CONDIÇÕES
 1.Ter executado CDU [Cadastro de disciplina](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-disciplina)
+
 2.Ter executado CDU [Cadastro de curso](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-curso)
 
 ### FLUXO PRINCIPAL
 1.Usuário acessa o link "Cadastro de turmas"
-2.Sistema mostra consulta de turmas ja cadastradas 
+2.Sistema mostra consulta de turmas já cadastradas 
 3.Usuário clica no botão "Cadastrar"
 4. Sistema abre a tela de cadastro
 5.
@@ -30,8 +31,11 @@ Alternativa ao passo 3 - {Passo 3}**
 ### ESTRUTURA DE DADOS
 **Turma**
 1.NOME
+
 2.ANO
+
 3.[DISCIPLINA](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-disciplina)
+
 4.[CURSO](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-curso)
 
 ### REGRAS DE NEGÓCIO
