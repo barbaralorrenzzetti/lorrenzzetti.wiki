@@ -32,7 +32,7 @@ Efetuar cadastro de responsáveis
 3.Sistema exibe a mensagem "Campo obrigatório não preenchido"
 
 ### ESTRUTURA DE DADOS
-**RESPONSÁVEIS**
+**Responsáveis**
 
 1.NOME
 
