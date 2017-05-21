@@ -38,8 +38,6 @@ Efetuar cadastro de contas
 
 3.Sistema exibe mensagem "Campos obrigatórios não estão preenchidos"
 
-
-
 ### ESTRUTURA DE DADOS
 **Contas**
 
@@ -54,6 +52,7 @@ Efetuar cadastro de contas
 5.DATA DA ABERTURA
 
 ###REGRAS DE NEGÓCIO
+
 1.RN1 - Validar nome do banco (tamanho mínimo)
 
 2.RN2 - Campos obrigatórios (Preenchimento de campos obrigatórios)
