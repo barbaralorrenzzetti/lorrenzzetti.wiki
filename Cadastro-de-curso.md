@@ -23,20 +23,28 @@ Efetuar cadastro de curso
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 7**
+
 1.Usuário não preenche o nome do curso
+
 2.Sistema valida RN1
+
 3.Sistema exibe mensagem "Nome do curso deve conter no mínimo 5 caracteres"
 
 **Alternativa ao passo 7**
+
 1.Usuário não preenche o campo carga horária
+
 2.Sistema valida RN2
+
 3.Sistema exibe mensagem "Carga horária não foi preenchida, deseja continuar?"
 
 ### ESTRUTURA DE DADOS
 **Curso**
 1.NOME 
+
 2.CARGA HORÁRIA
 
 ### REGRAS DE NEGÓCIO
 RN1 - Validar nome do curso (tamanho mínimo)
+
 RN2 - Preenchimento de carga horária
