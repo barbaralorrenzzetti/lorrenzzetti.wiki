@@ -15,22 +15,27 @@ Efetuar cadastro de turmas
 
 2.Sistema mostra consulta de turmas já cadastradas 
 
-3.Usuário clica no botão "Cadastrar"
+3.Usuário clica no botão "Novo"
 
-4. Sistema abre a tela de cadastro
+4.Sistema abre a tela de cadastro
 
-5.
+5.Usuário preenche as informações
+
+6.Usuário clica no botão salvar 
+
+7.Sistema valida a regra de negócio (RN1)
+
+8.Sistema exibe mensagem "Salvo com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
+**Alternativa ao passo 7**
 
-Alternativa ao passo 3 - {Passo 3}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
+1.Usuário excedeu número de vagas
+
+2.Sistema valida RN1
+
+3.Sistema exibe mensagem "Numero de vagas excedido"
+
 
 ### ESTRUTURA DE DADOS
 **Turma**
@@ -44,6 +49,4 @@ Alternativa ao passo 3 - {Passo 3}**
 4.[CURSO](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-curso)
 
 ### REGRAS DE NEGÓCIO
-1.{regra 1}
-2.{regra 2}
-3.{regra 3}
+1.RN1 - Número de vagas
