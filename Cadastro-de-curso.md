@@ -40,6 +40,7 @@ Efetuar cadastro de curso
 
 ### ESTRUTURA DE DADOS
 **Curso**
+
 1.NOME 
 
 2.CARGA HORÁRIA
