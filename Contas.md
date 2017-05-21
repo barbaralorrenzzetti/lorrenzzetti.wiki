@@ -34,7 +34,7 @@ Efetuar cadastro de contas
 
 1.Usuário não preencheu campos obrigatórios 
 
-2.Sistema valida RN1
+2.Sistema valida RN2
 
 3.Sistema exibe mensagem "Campos obrigatórios não estão preenchidos"
 
@@ -55,4 +55,5 @@ Efetuar cadastro de contas
 
 ###REGRAS DE NEGÓCIO
 1.RN1 - Validar nome do banco (tamanho mínimo)
+
 2.RN2 - Campos obrigatórios (Preenchimento de campos obrigatórios)
