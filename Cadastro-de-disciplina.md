@@ -2,7 +2,7 @@
 Efetuar cadastro de disciplinas
 
 ### ATORES
-1. Secretária
+1. Secretaria
 
 ### FLUXO PRINCIPAL
 1.Usuário acessa o link "Cadastro de disciplinas"
@@ -23,6 +23,7 @@ Efetuar cadastro de disciplinas
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 7**
+
 1.Usuário não preenche nome da disciplina 
 
 2.Sistema valida RN1
@@ -32,6 +33,7 @@ Efetuar cadastro de disciplinas
 
 ### ESTRUTURA DE DADOS
 **Disciplina**
+
 1.NOME
 
 2.CARGA HORÁRIA
