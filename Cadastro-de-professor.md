@@ -5,7 +5,7 @@ Efetuar cadastro de professores
 1. Secretaria
 
 ### FLUXO PRINCIPAL
-1.Usuário acessa o link "Cadastro de professores"
+1.Usuário acessa o link "Cadastro de professor"
 
 2.Sistema mostra consulta de professores já cadastradas 
 
