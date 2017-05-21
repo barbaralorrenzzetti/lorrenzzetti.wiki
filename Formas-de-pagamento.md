@@ -38,6 +38,7 @@ Efetuar cadastro de formas de pagamento
 
 2.TIPO
 
+3.DATA DE VENCIMENTO
 
 ### REGRAS DE NEGÓCIO
 1.RN1 - Validar nome da forma de pagamento (tamanho mínimo)
