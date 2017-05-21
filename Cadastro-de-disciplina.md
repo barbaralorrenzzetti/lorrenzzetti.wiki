@@ -1,11 +1,11 @@
 ### DESCRIÇÃO
-Efetuar cadastro de disciplinas
+Efetuar cadastro de disciplina
 
 ### ATORES
 1. Secretaria
 
 ### FLUXO PRINCIPAL
-1.Usuário acessa o link "Cadastro de disciplinas"
+1.Usuário acessa o link "Cadastro de disciplina"
 
 2.Sistema mostra consulta de disciplinas já cadastradas
 
