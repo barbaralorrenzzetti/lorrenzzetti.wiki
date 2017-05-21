@@ -32,7 +32,7 @@ Efetuar cadastro de professores
 
 
 ### ESTRUTURA DE DADOS
-**Professores**
+**Professor**
 
 1.NOME
 
