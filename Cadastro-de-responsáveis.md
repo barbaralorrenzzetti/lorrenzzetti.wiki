@@ -1,40 +1,48 @@
-### NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-Efetuar cadastro de turmas
+Efetuar cadastro de aluno
 
 ### ATORES
-1. Secretária
-
-
-### PRÉ-CONDIÇÕES
-1.Ter executado CDU [Cadastro de disciplina](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-disciplina)
-2.Ter executado CDU [Cadastro de curso](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-curso)
+1. Secretaria
 
 ### FLUXO PRINCIPAL
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
+1.Usuário acessa o link "Cadastro de responsáveis"
+
+2.Sistema mostra consulta de responsáveis já cadastradas 
+
+3.Usuário clica no botão "Novo"
+
+4.Sistema abre a tela de cadastro
+
+5.Usuário preenche as informações
+
+6.Usuário clica no botão salvar 
+
+7.Sistema valida a regra de negócio (RN1)
+
+8.Sistema exibe mensagem "Salvo com sucesso"
+
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
+**Alternativa ao passo 7**
 
-Alternativa ao passo 3 - {Passo 3}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
+1.Usuário não preenche campo obrigatório
+
+2.Sistema valida RN1
+
+3.Sistema exibe a mensagem "Campo obrigatório não preenchido"
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1.{campo 1}
-2.{campo 2}
-3.{campo 3}
+**ALUNO**
+
+1.NOME
+
+2.CPF
+
+3.RG
+
+4.NASCIMENTO
+
+5.ENDEREÇO
 
 ### REGRAS DE NEGÓCIO
-1.{regra 1}
-2.{regra 2}
-3.{regra 3}
+1.RN1 - Campos obrigatórios (Verificar preenchimento de campos obrigatórios)
