@@ -38,7 +38,7 @@ Efetuar cadastro de aluno
 3.Sistema exibe aviso "Aluno sem CPF cadastrado. Deseja continuar?"
 
 ### ESTRUTURA DE DADOS
-**ALUNO**
+**Aluno**
 
 1.NOME
 
