@@ -1,5 +1,5 @@
 ### DESCRIÇÃO
-Efetuar cadastro de aluno
+Efetuar cadastro de responsáveis
 
 ### ATORES
 1. Secretaria
@@ -32,7 +32,7 @@ Efetuar cadastro de aluno
 3.Sistema exibe a mensagem "Campo obrigatório não preenchido"
 
 ### ESTRUTURA DE DADOS
-**ALUNO**
+**RESPONSÁVEIS**
 
 1.NOME
 
