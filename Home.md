@@ -4,7 +4,9 @@
 
 ## Financeiro
 ### Cadastro
-[Bancos](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Bancos)
+* [Bancos](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Bancos)
+* [Contas](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Contas)
+
 
 ## Acadêmico 
 ### Cadastro
