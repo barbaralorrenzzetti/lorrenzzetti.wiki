@@ -6,6 +6,8 @@
 ### Cadastro
 * [Bancos](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Bancos)
 * [Contas](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Contas)
+* [Formas de pagamento ](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Formas-de-pagamento)
+
 
 
 ## Acadêmico 
