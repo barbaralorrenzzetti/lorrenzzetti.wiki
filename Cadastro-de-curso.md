@@ -39,7 +39,7 @@ Efetuar cadastro de curso
 3.Sistema exibe mensagem "Carga horária não foi preenchida, deseja continuar?"
 
 ### ESTRUTURA DE DADOS
-**Curso**
+**CURSO**
 
 1.NOME 
 
