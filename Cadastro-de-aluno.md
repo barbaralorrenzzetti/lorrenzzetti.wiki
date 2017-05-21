@@ -32,7 +32,9 @@ Efetuar cadastro de aluno
 **Alternativa ao passo 7**
 
 1.Usuário não preenche campo CPF 
+
 2.Sistema valida RN1
+
 3.Sistema exibe aviso "Aluno sem CPF cadastrado. Deseja continuar?"
 
 ### ESTRUTURA DE DADOS
