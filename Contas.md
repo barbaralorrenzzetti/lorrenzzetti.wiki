@@ -51,7 +51,7 @@ Efetuar cadastro de contas
 
 5.DATA DA ABERTURA
 
-###REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 1.RN1 - Validar nome do banco (tamanho mínimo)
 
