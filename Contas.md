@@ -17,7 +17,7 @@ Efetuar cadastro de contas
 
 6.Usuário clica no botão salvar 
 
-7.Sistema valida a regra de negócio (RN1)
+7.Sistema valida a regra de negócio (RN1),(RN2)
 
 8.Sistema exibe mensagem "Salvo com sucesso"
 
