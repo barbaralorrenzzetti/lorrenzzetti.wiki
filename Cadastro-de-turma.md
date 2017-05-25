@@ -49,4 +49,4 @@ Efetuar cadastro de turmas
 4.[CURSO](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-curso)
 
 ### REGRAS DE NEGÓCIO
-1.RN1 - Número de vagas
+1.RN1 - Número de vagas 40 alunos
