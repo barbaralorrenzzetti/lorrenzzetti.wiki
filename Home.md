@@ -20,4 +20,7 @@
 * [Aluno](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-aluno)
 * [Responsáveis ](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-respons%C3%A1veis)
 
+
+*[Enturmar aluno](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Enturmar-aluno)
+
 ## Relatórios
