@@ -29,16 +29,18 @@ Efetua enturmação de alunos em turmas disponíveis
 
 7.Usuário clica em "inserir nota"
 
-8.Sistema valida regra RN1 - Nota não pode ser menor que 1,00
+8.Usuário digita as notas
 
-9.Sistema valida regra RN2 - Nota não pode ser maior que 10,00
+9.Sistema valida regra RN1 - Nota não pode ser menor que 1,00
 
-10.Usuário seleciona opção "Finalizar"
+10.Sistema valida regra RN2 - Nota não pode ser maior que 10,00
 
-11.Sistema atualiza notas do aluno
+11.Usuário seleciona opção "Finalizar"
+
+12.Sistema atualiza notas do aluno
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 8**
+**Alternativa ao passo 9**
 
 1.Usuário digita nota inferior a 1,00
 
@@ -46,7 +48,7 @@ Efetua enturmação de alunos em turmas disponíveis
 
 3.Sistema não grava a nota
 
-**Alternativa ao passo 9**
+**Alternativa ao passo 10**
 
 1.Usuário digita nota superior a 10,00
 
