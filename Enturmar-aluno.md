@@ -47,10 +47,12 @@ Efetua enturmação de alunos em turmas disponíveis
 
 3.Sistema não efetua enturmação
 
-Alternativa ao passo 3 - {Passo 3}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
+Alternativa ao passo 10**
+1.Usuário seleciona aluno com pendência financeira
+
+2.Sistema exibe mensagem "Aluno com pendência financeira"
+
+3.Sistema não efetua enturmação
 
 ### ESTRUTURA DE DADOS
 **ENTURMAÇÃO**
@@ -67,5 +69,5 @@ Alternativa ao passo 3 - {Passo 3}**
 1. RN1 - Validar número máximo de alunos por turma
 
 2. RN2 - Não permitir enturmação de aluno com pendencia financeira
-3. RN3 - 
+
 
