@@ -47,7 +47,7 @@ Efetua enturmação de alunos em turmas disponíveis
 
 3.Sistema não efetua enturmação
 
-Alternativa ao passo 10**
+**Alternativa ao passo 10**
 
 1.Usuário seleciona aluno com pendência financeira
 
