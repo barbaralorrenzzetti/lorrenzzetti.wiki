@@ -1,5 +1,5 @@
 ### DESCRIÇÃO
-Efetua enturmação de alunos em turmas disponíveis
+Digitar notas das avaliações
 
 ### ATORES
 1. Secretaria
