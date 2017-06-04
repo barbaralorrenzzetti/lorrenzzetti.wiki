@@ -71,4 +71,5 @@ Efetua enturmação de alunos em turmas disponíveis
 
 2. RN2 - Não permitir enturmação de aluno com pendencia financeira
 
-
+###Protótipo
+![Protótipo](https://www.draw.io/#G0B_bjP5B3PoHMQXplNllXLWdOYlE)
