@@ -48,6 +48,7 @@ Efetua enturmação de alunos em turmas disponíveis
 3.Sistema não efetua enturmação
 
 Alternativa ao passo 10**
+
 1.Usuário seleciona aluno com pendência financeira
 
 2.Sistema exibe mensagem "Aluno com pendência financeira"
