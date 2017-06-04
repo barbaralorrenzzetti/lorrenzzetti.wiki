@@ -21,7 +21,7 @@ Digitar notas das avaliações
 
 3.Usuário seleciona turma
 
-4.Sistema exibe alunos listagem de alunos
+4.Sistema exibe listagem de alunos
 
 5.Usuário seleciona o aluno desejado
 
