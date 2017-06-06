@@ -6,7 +6,7 @@ Agendar avaliações
 
 2. Coordenador 
 
-3.Professor
+3. Professor
 
 ### PRÉ-CONDIÇÕES
 1.Ter realizado o CDU [Cadastro de disciplina](https://github.com/barbaralorrenzzetti/lorrenzzetti/wiki/Cadastro-de-disciplina)
