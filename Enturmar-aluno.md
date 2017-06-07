@@ -71,6 +71,6 @@ Efetua enturmação de alunos em turmas disponíveis
 
 2. RN2 - Não permitir enturmação de aluno com pendencia financeira
 
-###PROTÓTIPO
+### PROTÓTIPO
 
 ![Enturmar aluno](https://github.com/barbaralorrenzzetti/lorrenzzetti/blob/master/Enturmar%20aluno.jpg)
