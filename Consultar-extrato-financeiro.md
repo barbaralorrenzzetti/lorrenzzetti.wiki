@@ -60,3 +60,5 @@ Consultar movimentações da instituição
 ### REGRAS DE NEGÓCIO
 1. RN1 - Data válida
 
+###PROTÓTIPO
+![Extrato](https://github.com/barbaralorrenzzetti/lorrenzzetti/blob/master/Consultar%20extrato%20financeiro%20.jpg)
