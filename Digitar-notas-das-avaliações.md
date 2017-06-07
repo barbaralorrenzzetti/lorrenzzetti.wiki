@@ -19,7 +19,7 @@ Digitar notas das avaliações
 
 2.Sistema exibe a listagem de turmas do ano letivo atual
 
-3.Usuário seleciona turma
+3.Usuário seleciona turma (protótipo anexo)
 
 4.Sistema exibe listagem de alunos
 
@@ -71,3 +71,6 @@ Digitar notas das avaliações
 
 2. RN2 - Nota não pode ser maior que 10,00
 
+
+### PROTÓTIPO
+![Inserir notas](https://github.com/barbaralorrenzzetti/lorrenzzetti/blob/master/Inserir%20notas%20de%20avalia%C3%A7%C3%B5es.jpg)
