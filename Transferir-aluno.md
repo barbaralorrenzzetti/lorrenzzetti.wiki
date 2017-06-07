@@ -1,5 +1,5 @@
 ### DESCRIÇÃO
-transferir aluno de turma
+Transferir aluno de turma
 
 ### ATORES
 1. Secretaria
@@ -41,7 +41,7 @@ transferir aluno de turma
 15.Sistema atualiza listagem de turmas 
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 9**
+**Alternativa ao passo 11**
 
 1.Usuário não seleciona a turma de transferência
 
