@@ -16,7 +16,7 @@ Efetua enturmação de alunos em turmas disponíveis
 
 2.Sistema exibe a listagem de turmas do ano letivo atual
 
-3.Usuário seleciona turma
+3.Usuário seleciona turma (protótipo anexo)
 
 4.Sistema exibe alunos já enturmados na turma selecionada
 
