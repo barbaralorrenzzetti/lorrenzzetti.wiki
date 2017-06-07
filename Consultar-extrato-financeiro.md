@@ -16,7 +16,7 @@ Consultar movimentações da instituição
 ### FLUXO PRINCIPAL
 1.Usuário acessa a tela de extrato financeiro
 
-2.Sistema exibe a listagem de Bancos
+2.Sistema exibe a listagem de Bancos (protótipo anexo)
 
 3.Usuário seleciona banco desejado
 
